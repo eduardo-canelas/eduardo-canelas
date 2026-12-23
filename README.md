@@ -15,15 +15,15 @@ Pick a ball to open the project.
 
 ## The scorecard
 
-| Project | What it does | My part | Built with |
-| :-- | :-- | :-- | :-- |
-| [Risker](https://risker.com) | Shows independent insurance agents which carriers fit a client, and why. | Lead software engineer and project manager, AI systems | Next.js, Supabase, Claude |
-| Instituto Oftalmológico del Tolima | Patient booking and a staff ERP for an eye clinic. A booking lands on the staff board by itself. | Software engineer | TypeScript, Next.js, Fastify |
-| [CLOZI](https://clozi.vercel.app) | Picks outfits from the clothes you already own. Pre-launch, with a waitlist. | Co-founder | React Native, TypeScript, Supabase |
-| [TapFredi](https://tapfredi-landing.vercel.app) | A shared fridge for the whole house. Tap the door sticker to see inside. | Solo, my own product | Expo, Firebase, Gemini |
-| [EduWealth](https://eduwealth-app.vercel.app) | Tells college students one number: what is safe to spend this week. | Solo, my own app | Expo, React Native, TypeScript |
-| [Lu Canelas Studio](https://lucanelasstudio.com) | A hand-written site for an interior design studio, and the admin it runs on. | Freelance engineer | JavaScript, Supabase, Postgres |
-| [RoutePulse](https://route-pulse.vercel.app) | Ranks deliveries by risk, so the one in trouble shows up first. | Backend and AI, in a team of five | React, MongoDB, Gemini |
+| Project and my part | What it does and what runs it |
+| :-- | :-- |
+| **[Risker](https://risker.com)**<br>Lead software engineer and project manager, AI systems | Shows independent insurance agents which carriers fit a client, and why.<br><sub>Next.js, Supabase, Claude</sub> |
+| **Instituto Oftalmológico del Tolima**<br>Software engineer | Patient booking and a staff ERP for an eye clinic. A booking lands on the staff board by itself.<br><sub>TypeScript, Next.js, Fastify</sub> |
+| **[CLOZI](https://clozi.vercel.app)**<br>Co-founder | Picks outfits from the clothes you already own. Pre-launch, with a waitlist.<br><sub>React Native, TypeScript, Supabase</sub> |
+| **[TapFredi](https://tapfredi-landing.vercel.app)**<br>Solo, my own product | A shared fridge for the whole house. Tap the door sticker to see inside.<br><sub>Expo, Firebase, Gemini</sub> |
+| **[EduWealth](https://eduwealth-app.vercel.app)**<br>Solo, my own app | Tells college students one number: what is safe to spend this week.<br><sub>Expo, React Native, TypeScript</sub> |
+| **[Lu Canelas Studio](https://lucanelasstudio.com)**<br>Freelance engineer | A hand-written site for an interior design studio, and the admin it runs on.<br><sub>JavaScript, Supabase, Postgres</sub> |
+| **[RoutePulse](https://route-pulse.vercel.app)**<br>Backend and AI, in a team of five | Ranks deliveries by risk, so the one in trouble shows up first.<br><sub>React, MongoDB, Gemini</sub> |
 
 ## Code you can read
 

@@ -10,7 +10,7 @@ Everything on the profile is rendered by these scripts. You need Blender, Python
 | `balls.py`, `ballprints.py` | The six project balls and what is printed on them |
 | `mark.py`, `textures.py` | The CETECH wordmark and the prints for the white ball |
 | `hue.py` | Keeps the lime from turning green in the shadows |
-| `encode.py`, `encode_balls.py` | Turn PNG frames into looping WebP files |
+| `encode.py` | Turns PNG frames into one looping WebP. Every frame is stored whole, so dark areas stay clean |
 | `closing.py` | The wordmark at the end of the page, as an animated SVG |
 
 ```bash
@@ -19,8 +19,8 @@ python3 textures.py
 ./run.sh hero.py --all --tall --w 720 --h 800 --out tall
 ./run.sh balls.py
 python3 hue.py wide wide_h
-python3 encode.py wide_h hero.webp 76 24
-python3 encode_balls.py ../art
+python3 encode.py wide_h ../art/hero.webp 62 24
+python3 encode.py balls/risker ../art/ball-risker.webp 48 20 1 380
 python3 closing.py ../art
 ```
 
