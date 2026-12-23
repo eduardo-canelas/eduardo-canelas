@@ -1,175 +1,48 @@
-<h1 align="center">
-  Eduardo Canelas
-</h1>
+<p align="center"><a href="https://www.cetechlabs.com"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="art/hero-phone-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="art/hero-still.webp"><source media="(max-width: 600px)" srcset="art/hero-phone.webp"><img src="art/hero.webp" width="100%" alt="Eduardo Canelas Eterovic, software engineer and AI engineer. A short film: my real contribution graph becomes a fairway, a white CETECH golf ball bounces through the months, stops on the edge of today's square and drops in. A lime wave then lights up the whole year."></picture></a></p>
 
-<h3 align="center">
-  Full-stack engineer · AI &amp; data systems
-</h3>
+# I just love to build things.
 
-<p align="center">
-  <a href="https://eduardocanelas.vercel.app/#top">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=700&lines=I+build+full-stack+products;AI-assisted+workflows;and+motion-rich+interfaces;Listen+%E2%86%92+Sketch+%E2%86%92+Build+%E2%86%92+Iterate" alt="What I do" />
-  </a>
-</p>
+The kind that fixes real-world problems. I'm a software engineer and AI engineer in Winter Park, Florida. I lead engineering and AI systems at [Risker](https://risker.com), I co-founded [CLOZI](https://clozi.vercel.app), and I build the booking site and staff ERP for an eye clinic in Colombia. CETECH is the name I put on my work. The rest of it is at [cetechlabs.com](https://www.cetechlabs.com).
 
-<p align="center">
-  <a href="https://eduardocanelas.vercel.app/#top"><img src="https://img.shields.io/badge/Portfolio-eduardocanelas.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:ed.canelas.m@gmail.com"><img src="https://img.shields.io/badge/Email-ed.canelas.m@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/eduardo-canelas"><img src="https://komarev.com/ghpvc/?username=eduardo-canelas&style=for-the-badge&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views" /></a>
-</p>
+The film above is my real graph. The hole is 23 December 2026, the day I made it.
 
----
+## Six in play
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png" /><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png" width="22" /></picture> &nbsp; Hey, I'm Eduardo
+Pick a ball to open the project.
 
-> *Software engineer based in Orlando, FL. I care about the **craft** — full-stack products that feel inevitable, AI workflows that quietly change how people work, and motion-rich interfaces that earn every pixel.*
+<p align="center"><a href="https://risker.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ball-risker-still.webp"><img src="art/ball-risker.webp" width="33%" alt="Risker: carrier matching for agents"></picture></a><a href="https://clozi.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ball-clozi-still.webp"><img src="art/ball-clozi.webp" width="33%" alt="CLOZI: your closet, picked for you"></picture></a><a href="https://tapfredi-landing.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ball-tapfredi-still.webp"><img src="art/ball-tapfredi.webp" width="33%" alt="TapFredi: one fridge, the whole house"></picture></a></p>
+<p align="center"><a href="https://eduwealth-app.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ball-eduwealth-still.webp"><img src="art/ball-eduwealth.webp" width="33%" alt="EduWealth: safe to spend this week"></picture></a><a href="https://lucanelasstudio.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ball-lcs-still.webp"><img src="art/ball-lcs.webp" width="33%" alt="Lu Canelas Studio: interiors, hand-built site"></picture></a><a href="https://route-pulse.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/ball-routepulse-still.webp"><img src="art/ball-routepulse.webp" width="33%" alt="RoutePulse: deliveries, ranked by risk"></picture></a></p>
 
-```ts
-const eduardo = {
-  location:   "Orlando, FL  ·  he/him",
-  studying:   "B.S. Information Technology · UCF · graduated May 9, 2026",
-  building:   ["Risker", "CLOZI", "RoutePulse"],
-  focus:      ["full-stack", "AI agents", "data systems", "motion UX"],
-  philosophy: "Listen → Sketch → Build → Iterate",
-  status:     "open to collaborations & internships ✦",
-};
-```
+## The scorecard
 
-- 📍 &nbsp; Based in **Orlando, Florida**
-- 💻 &nbsp; Passionate about **software development & systems architecture**
-- 🌱 &nbsp; Currently going deep on **Java, distributed systems & agentic AI**
-- 👀 &nbsp; Open to **collaborations, internships, and ambitious side quests**
-- 📫 &nbsp; Reach me at **ed.canelas.m@gmail.com**
+| Project and my part | What it does and what runs it |
+| :-- | :-- |
+| **[Risker](https://risker.com)**<br>Lead software engineer and project manager, AI systems | Shows independent insurance agents which carriers fit a client, and why.<br><sub>Next.js, Supabase, Claude</sub> |
+| **Instituto Oftalmológico del Tolima**<br>Software engineer | Patient booking and a staff ERP for an eye clinic. A booking lands on the staff board by itself.<br><sub>TypeScript, Next.js, Fastify</sub> |
+| **[CLOZI](https://clozi.vercel.app)**<br>Co-founder | Picks outfits from the clothes you already own. Pre-launch, with a waitlist.<br><sub>React Native, TypeScript, Supabase</sub> |
+| **[TapFredi](https://tapfredi-landing.vercel.app)**<br>Solo, my own product | A shared fridge for the whole house. Tap the door sticker to see inside.<br><sub>Expo, Firebase, Gemini</sub> |
+| **[EduWealth](https://eduwealth-app.vercel.app)**<br>Solo, my own app | Tells college students one number: what is safe to spend this week.<br><sub>Expo, React Native, TypeScript</sub> |
+| **[Lu Canelas Studio](https://lucanelasstudio.com)**<br>Freelance engineer | A hand-written site for an interior design studio, and the admin it runs on.<br><sub>JavaScript, Supabase, Postgres</sub> |
+| **[RoutePulse](https://route-pulse.vercel.app)**<br>Backend and AI, in a team of five | Ranks deliveries by risk, so the one in trouble shows up first.<br><sub>React, MongoDB, Gemini</sub> |
 
----
+## Code you can read
 
-## 🧠 &nbsp; Tech Stack
+Most of my product code is private. These repos are open:
 
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
+- [RoutePulse](https://github.com/eduardo-canelas/Group-Project) scores package risk in plain code and keeps briefing without an API key.
+- [Nile Dot Com](https://github.com/eduardo-canelas/E-Store-Application) is a class assignment I rebuilt into layers, with plain-language search and 26 JUnit tests in CI.
+- [Multi-Threaded Routing](https://github.com/eduardo-canelas/Multi-Threaded-Routing) runs up to ten stations on shared conveyors. A fixed lock order keeps them from deadlocking.
 
-### Frameworks & Runtimes
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" />
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" />
-</p>
+## My year on the graph
 
-### Data & Infrastructure
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</p>
+7,607 contributions, read on 23 December 2026. I showed up on 232 days. The biggest was 15 October, with 334.
 
-### Tooling
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-</p>
+## How I made this page
 
----
+I rendered it in Blender from Python. One script reads my contribution calendar and builds a block for every day, taller on busier days. The ball has the same 348 dimples as the one on [cetechlabs.com](https://www.cetechlabs.com). Nothing here loads from a stats service, and if your device asks for less motion you get stills. The scripts are in [`studio/`](studio).
 
-## 📊 &nbsp; GitHub at a Glance
+## Let's talk
 
-<div align="center">
+[edu.canelas.e@gmail.com](mailto:edu.canelas.e@gmail.com) · [LinkedIn](https://www.linkedin.com/in/eduardo-canelas-eterovic) · [cetechlabs.com](https://www.cetechlabs.com)
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=eduardo-canelas&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0EA5E9&icon_color=0EA5E9&text_color=C9D1D9&include_all_commits=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardo-canelas&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0EA5E9&text_color=C9D1D9&langs_count=10" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=eduardo-canelas&theme=tokyonight&hide_border=true&background=0D1117&stroke=0EA5E9&ring=0EA5E9&fire=F59E0B&currStreakLabel=0EA5E9" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=eduardo-canelas&theme=tokyo-night&bg_color=0D1117&color=0EA5E9&line=0EA5E9&point=F8FAFC&hide_border=true&area=true" />
-
-</div>
-
----
-
-## 🚀 &nbsp; Featured Work
-
-<table>
-<tr>
-<td width="50%" valign="top"><h3>🏎️ <a href="https://eduardocanelas.vercel.app/#projects">RoutePulse</a></h3><p>Full-stack <b>MERN logistics platform</b> with a <b>Gemini 2.5</b> AI layer. Real-time route intelligence, multi-tenant ops, predictive ETAs.</p><p><code>React</code> · <code>Node</code> · <code>MongoDB</code> · <code>Gemini 2.5</code></p></td>
-<td width="50%" valign="top"><h3>👗 <a href="https://eduardocanelas.vercel.app/#projects">CLOZI</a></h3><p><b>AI wardrobe app</b> — "ChatGPT for clothes." Co-founder. Native mobile, computer-vision sorting, Gen-Z first.</p><p><code>React Native</code> · <code>Expo</code> · <code>Supabase</code> · <code>TypeScript</code></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>📈 <a href="https://eduardocanelas.vercel.app/#projects">Risker</a></h3><p><b>AI backend system</b> for portfolio risk + agent-driven analysis. Currently auditing &amp; rebuilding the stack.</p><p><code>Python</code> · <code>FastAPI</code> · <code>Next.js</code> · <code>Supabase</code></p></td>
-<td width="50%" valign="top"><h3>⚡ <a href="https://eduardocanelas.vercel.app/#projects">Multi-Threaded Routing</a></h3><p>Low-level <b>concurrent programming</b> project — threading models, lock-free queues, throughput benchmarks.</p><p><code>C</code> · <code>POSIX threads</code> · <code>Systems</code></p></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><h3>🛒 <a href="https://eduardocanelas.vercel.app/#projects">Nile Commerce</a></h3><p>End-to-end <b>e-commerce platform</b> — auth, payments, admin tooling, inventory state machine.</p><p><code>MERN</code> · <code>Stripe</code> · <code>Mongoose</code></p></td>
-<td width="50%" valign="top"><h3>🌱 <a href="https://eduardocanelas.vercel.app/#projects">Habitz</a></h3><p><b>Habit-tracking UX</b> experiment — motion-led mobile interface, dopamine-aware nudges.</p><p><code>React Native</code> · <code>Motion</code> · <code>UX</code></p></td>
-</tr>
-</table>
-
-<div align="center">
-
-[**→ See the full Project Map**](https://eduardocanelas.vercel.app/#projects)
-
-</div>
-
----
-
-## 🛠️ &nbsp; How I Work
-
-```
-1. Listen     →  understand the actual problem, not the requested feature
-2. Sketch     →  data model + flow before pixels
-3. Build      →  small, atomic, shippable increments
-4. Iterate    →  measure, talk to users, throw away what doesn't earn its keep
-```
-
-Real love for the craft. I'd rather ship one thing that quietly changes how people work than ten things that look good in a screenshot.
-
----
-
-## 🏆 &nbsp; Trophy Case
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=eduardo-canelas&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" />
-
-</div>
-
----
-
-## 🤝 &nbsp; Let's Build Something
-
-<div align="center">
-
-<a href="https://eduardocanelas.vercel.app/#top"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:ed.canelas.m@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/eduardo-canelas"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:0F172A&height=120&section=footer&text=%E2%9C%A6%20Listen%20%E2%86%92%20Sketch%20%E2%86%92%20Build%20%E2%86%92%20Iterate%20%E2%9C%A6&fontColor=F8FAFC&fontSize=16&fontAlignY=72" />
-
-</div>
+<p align="center"><a href="https://www.cetechlabs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="art/closing-dark.svg"><img src="art/closing-light.svg" width="100%" alt="CETECH. A golf ball hops across the letters and lands on the lime bar."></picture></a></p>
